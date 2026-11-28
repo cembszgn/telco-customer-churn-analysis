@@ -1,5 +1,10 @@
 # Telco Customer Churn — Makine Öğrenmesi
 
+## Proje erişim bağlantıları
+- **GitHub kaynak kod deposu:** https://github.com/cembszgn/telco-customer-churn-analysis
+- **Notebook (GitHub):** https://github.com/cembszgn/telco-customer-churn-analysis/blob/main/notebooks/Telco_Churn_Analizi.ipynb
+- **Google Colab:** https://colab.research.google.com/github/cembszgn/telco-customer-churn-analysis/blob/main/notebooks/Telco_Churn_Analizi.ipynb
+
 ## Gereksinimler ve çalıştırma
 Python 3.10+; `pip install -r requirements.txt`; `python src/train.py`. Veri CSV pakete dahildir. Notebook: `notebooks/Telco_Churn_Analizi.ipynb`.
 
